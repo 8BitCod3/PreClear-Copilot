@@ -1,0 +1,6 @@
+{
+  "name": "PreClear",
+  "description": "AI Healthcare Prior Authorization Copilot — Send the insurer a complete request the first time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
